@@ -44,7 +44,9 @@ class _TodoPageState extends State<TodoPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Simple Todo App'),
+        title: const Text('Materi Github | 28/12/25'),
+        elevation: 1,
+        backgroundColor: Colors.blueAccent,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16),
@@ -56,14 +58,14 @@ class _TodoPageState extends State<TodoPage> {
                   child: TextField(
                     controller: _controller,
                     decoration: const InputDecoration(
-                      hintText: 'Enter todo',
+                      hintText: 'Masukkan List Tugas',
                     ),
                   ),
                 ),
                 const SizedBox(width: 8),
                 ElevatedButton(
                   onPressed: addTodo,
-                  child: const Text('Add'),
+                  child: const Text('+'),
                 ),
               ],
             ),
