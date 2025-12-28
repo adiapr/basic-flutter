@@ -58,14 +58,14 @@ class _TodoPageState extends State<TodoPage> {
                   child: TextField(
                     controller: _controller,
                     decoration: const InputDecoration(
-                      hintText: 'Enter todo',
+                      hintText: 'Masukkan List Tugas',
                     ),
                   ),
                 ),
                 const SizedBox(width: 8),
                 ElevatedButton(
                   onPressed: addTodo,
-                  child: const Text('Add'),
+                  child: const Text('+'),
                 ),
               ],
             ),
